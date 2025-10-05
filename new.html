@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>Seeya</title>
+        <script>
+            function check()
+            {
+                let text;
+                text=document.getElementById("a").value;
+                if(text=="Seeya")
+            {
+                document.getElementById("pic").style.display="block";
+                document.getElementById("result").textContent=("");
+            }
+            else
+            {
+                document.getElementById("result").textContent=("veryyy wrongg");
+                document.getElementById("pic").style.display="none";
+            }
+
+            }
+
+        </script> 
+        </head>
+        <body>
+            <center>
+        <h1>Welcome to Seeya's page</h1>
+        <p>Enter a text</p>
+        <input type="text" id="a">
+        <br><br>
+        <button onclick="check()">Check</button>
+        <br><br> 
+        <div id="pic" style="display: none;"><img src="./WhatsApp Image 2025-09-30 at 10.31.06_514f8ab1.jpg" width="300px" height="400px">
+        </div>
+            <p id="result"></p>
+        </center>
+        </body>
